@@ -1,8 +1,8 @@
 # Student Study Hub
 
 **Project topic:** Student Study Hub (same topic for every team)  
-**Team members:** [Student A] and [Student B]  
-**Repository URL:** [add GitHub link]
+**Team members:** Adam Giddens and Crow O'Flaherty 
+**Repository URL:** (https://github.com/coflahe1/finalassignrepo)
 
 ## Purpose
 This small website is a practice artifact for collaborative Git and GitHub workflows. Visual sophistication is not graded.
