@@ -1,7 +1,7 @@
 # Student Study Hub
 
 **Project topic:** Student Study Hub (same topic for every team)  
-**Team members:** Adam Giddens and Crow O'Flaherty 
+**Team members:** Adam Giddens and Crow O'Flaherty   
 **Repository URL:** (https://github.com/coflahe1/finalassignrepo)
 
 ## Purpose
